@@ -3,3 +3,5 @@
 *.test
 .DS_Store
 /npm-dist/
+config.bat
+node_modules
